@@ -1,4 +1,4 @@
-##### Hi 👋 I'm Yasin Serhat Peker, a Fullstack developer passionate about System Design and scalable architectures.
+##### Hi 👋 I'm Yasin Serhat Peker, a Fullstack engineer passionate about System Design and scalable architectures.
 
 I'm a computer engineering undergraduate and Fullstack developer who enjoys understanding how complex software systems are designed, scaled, and maintained in production.
 
