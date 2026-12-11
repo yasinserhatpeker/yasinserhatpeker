@@ -4,7 +4,6 @@ Full Stack Software Engineer and Computer Engineering student at **Mersin Univer
 
 I build web applications end to end, from REST APIs, data models and access control to the user interfaces that bring them together.
 
-- 🔧 I work with a development team on an internal enterprise application used by 70+ engineering and IT staff, built with Django REST Framework, PostgreSQL and Vue 3.
 - 🔭 Currently building **SentinelAI**, an AI-powered observability platform for microservices.
 - 🌱 Interested in system design, software architecture and building great user experiences.
 
