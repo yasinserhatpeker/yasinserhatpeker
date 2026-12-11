@@ -1,10 +1,10 @@
 ### Hi, I'm Yasin Serhat Peker 👋
 
-Full Stack Software Engineer at **N2Mobil** and Computer Engineering student at **Mersin University** (graduating June 2027).
+Full Stack Software Engineer and Computer Engineering student at **Mersin University** (graduating June 2027).
 
 I mostly work on the backend: designing REST APIs, data models and access control, and making services reliable in production. I also build the frontends that use them.
 
-- 🔧 At N2Mobil, I work with the development team on an internal enterprise application used by 70+ engineering and IT staff, built with Django REST Framework, PostgreSQL and Vue 3.
+- 🔧 I work with a development team on an internal enterprise application used by 70+ engineering and IT staff, built with Django REST Framework, PostgreSQL and Vue 3.
 - 🔭 Currently building **SentinelAI**, an AI-powered observability platform for microservices.
 - 🌱 Interested in system design, distributed systems and backend architecture.
 
