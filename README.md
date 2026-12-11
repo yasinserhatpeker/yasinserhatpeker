@@ -1,6 +1,6 @@
 ### Hi, I'm Yasin Serhat Peker 👋
 
-I'm a Full Stack Software Engineer who builds web applications end to end, from REST APIs, data models and access control to the user interfaces that bring them together.
+I'm a Full Stack Software Engineer who builds end-to-end applications, from REST APIs, data models and access control to the user interfaces that bring them together.
 
 Recently, I've built an AI-powered observability platform for microservices (**SentinelAI**), a crypto and currency portfolio tracker with live market data (**CurrencyTracker**), and a Chrome extension for organizing prompts across ChatGPT, Claude and Gemini (**PromptStudio**).
 
