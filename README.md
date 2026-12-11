@@ -38,11 +38,11 @@ A Chrome extension to save, organize and reuse prompts directly inside ChatGPT, 
 
 ### Tech Stack
 
-**Languages:** Python, C#, SQL, JavaScript, TypeScript
-**Backend:** Django REST Framework, Celery, ASP.NET Core, Entity Framework Core
-**Frontend:** Vue 3, React
-**Data:** PostgreSQL, Microsoft SQL Server, Redis
-**Tools:** Git, Docker, GitHub Actions, GitLab CI/CD, pytest, OpenTelemetry
+- **Languages:** Python, C#, SQL, JavaScript, TypeScript
+- **Backend:** Django REST Framework, Celery, ASP.NET Core, Entity Framework Core
+- **Frontend:** Vue 3, React
+- **Data:** PostgreSQL, Microsoft SQL Server, Redis
+- **Tools:** Git, Docker, GitHub Actions, GitLab CI/CD, pytest, OpenTelemetry
 
 ### Contact
 
