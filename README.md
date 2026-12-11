@@ -1,10 +1,9 @@
 ### Hi, I'm Yasin Serhat Peker 👋
 
-Full Stack Software Engineer and Computer Engineering student at **Mersin University** (graduating June 2027).
+I'm a Full Stack Software Engineer who builds web applications end to end, from REST APIs, data models and access control to the user interfaces that bring them together.
 
-I build web applications end to end, from REST APIs, data models and access control to the user interfaces that bring them together.
+Recently, I've built an AI-powered observability platform for microservices (**SentinelAI**), a crypto and currency portfolio tracker with live market data (**CurrencyTracker**), and a Chrome extension for organizing prompts across ChatGPT, Claude and Gemini (**PromptStudio**).
 
-- 🔭 Currently building **SentinelAI**, an AI-powered observability platform for microservices.
 - 🌱 Interested in system design, software architecture and building great user experiences.
 
 ### Featured Projects
