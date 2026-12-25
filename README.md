@@ -17,10 +17,11 @@ Recently, I've built an AI-powered observability platform for microservices (**S
 ### Tech Stack
 
 - **Languages:** Python, C#, SQL, JavaScript, TypeScript
-- **Backend:** Django REST Framework, Celery, ASP.NET Core, Entity Framework Core
-- **Frontend:** Vue 3, React
-- **Data:** PostgreSQL, Microsoft SQL Server, Redis
-- **Tools:** Git, Docker, GitHub Actions, GitLab CI/CD, pytest, OpenTelemetry
+- **Frontend:** Vue 3, Pinia, Vue Router, Axios, Tailwind CSS, Vite, Vitest
+- **Backend:** Django REST Framework, ASP.NET Core, Entity Framework Core, REST APIs
+- **Libraries:** Celery, Simple JWT, drf-spectacular, django-redis, scikit-learn, NumPy, Polly, Serilog
+- **Databases:** PostgreSQL, Microsoft SQL Server, Redis
+- **Tools:** Git, GitLab CI/CD, GitHub Actions, Docker, pytest, OpenTelemetry, Swagger, Claude Code, GitHub Spec Kit
 
 ### Contact
 
