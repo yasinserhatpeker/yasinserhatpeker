@@ -10,7 +10,7 @@ Recently, I've built an AI-powered observability platform for microservices (**S
 
 | Project | Description | Stack |
 |---|---|---|
-| [SentinelAI](https://github.com/yasinserhatpeker/sentinel-AI) | Ingests OpenTelemetry data, detects anomalies with Isolation Forest models and suggests root causes with LLMs | Python, Django REST, Vue 3, scikit-learn, OpenTelemetry |
+| [SentinelAI](https://github.com/yasinserhatpeker/sentinelAI) | AI SRE platform that detects anomalies in OpenTelemetry data with Isolation Forest models, groups them into incidents and finds the root cause with its own engine | Python, Django REST, Vue 3, scikit-learn, PostgreSQL, Celery, OpenTelemetry |
 | [CurrencyTracker API](https://github.com/yasinserhatpeker/CurrencyTracker-API) | Crypto and currency portfolio tracking API with live market data and resilient HTTP clients | C#, ASP.NET Core 8, EF Core, PostgreSQL, Polly |
 | [PromptStudio](https://github.com/yasinserhatpeker/PromptStudio-UI) | Chrome extension to save and organize prompts in ChatGPT, Claude and Gemini, with its own [API](https://github.com/yasinserhatpeker/PromptStudio-API) | React, TypeScript, ASP.NET Core 9 |
 
